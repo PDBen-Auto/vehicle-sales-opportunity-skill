@@ -1,5 +1,20 @@
 # 차량 판매 시각화와 기회 연구
 
+<!-- product-guide:20261209:start -->
+
+## 워크플로 선택 기준
+
+### `vehicle-sales-opportunity`
+
+차량 액세서리 조사자를 위해 소매·도매·등록량을 섞기 전에 지표, 지역, 기간, 출처를 맞춰 비교합니다.
+
+**사례 결과와 제한.** 출처 기반 UTV 시나리오: 리콜·카탈로그 집단 중복 제거→범위가 있는 비교·조사 질문. 실제 액세서리 수요·장착 확인이 아닙니다.
+
+[공식 Skill 경로](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [영어 사례](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [중국어 사례](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 사용자가 명시한 출력 언어를 따르고, 지정이 없으면 요청 언어를 따릅니다. 명령, 스킬 ID, JSON 키, 열거값, 단위와 원문 인용은 유지합니다. 번역과 원문을 구분하고 언어로 국가, 통화, 관할을 추정하지 않습니다. 전체 명세의 관련 자료를 읽고 기존 검증과 권한 조건을 적용합니다.

@@ -1,4 +1,19 @@
 <!-- skill-i18n:start -->
+
+<!-- product-guide:20261209:start -->
+
+## Choose this workflow
+
+### `vehicle-sales-opportunity`
+
+For vehicle accessory researchers: keep metric, geography, period and source consistent before comparing categories, beyond mixing retail, wholesale and registrations.
+
+**Worked result and limits.** Source-backed UTV scenario: deduplicated recall/catalog cohorts → bounded category comparison and research questions; not measured accessory demand or confirmed fitment.
+
+[Formal Skill entry](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [English case](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Chinese case](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
+
+<!-- product-guide:20261209:end -->
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ### Complete specification

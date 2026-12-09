@@ -1,5 +1,20 @@
 # 跨载具销量可视化与机会调研
 
+<!-- product-guide:20261209:start -->
+
+## 如何选择此工作流
+
+### `vehicle-sales-opportunity`
+
+面向车辆配件研究者：比混用零售、批发及注册量多先统一指标、地区、期间和来源再比较品类。
+
+**案例结果及限制.** 有来源的 UTV 情景：召回/目录批次去重→有限边界品类比较及调研问题；不是实测配件需求或已确认适配。
+
+[正式 Skill 入口](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [英文案例](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [中文案例](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 按用户明确指定的语言输出，否则跟随请求语言。保留命令、技能 ID、JSON 键、枚举值、单位和来源原文；翻译与原文分开，不通过语言推定国家、币种或司法辖区。先读取完整规范中与任务相关的详细引用，执行原有校验和授权要求。

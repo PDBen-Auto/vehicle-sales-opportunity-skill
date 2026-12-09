@@ -1,5 +1,20 @@
 # 乗り物販売可視化と機会調査
 
+<!-- product-guide:20261209:start -->
+
+## このワークフローを選ぶ理由
+
+### `vehicle-sales-opportunity`
+
+車両用品の調査向け。小売・卸売・登録の混在を避け、指標、地域、期間、出典をそろえて比較します。
+
+**事例の結果と制約.** 出典付き UTV シナリオ：リコール・カタログ群の重複整理→範囲付き比較と調査課題。用品需要の実測や適合確認ではありません。
+
+[正式な Skill 入口](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [英語の事例](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [中国語の事例](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 ユーザーが明示した言語で出力し、指定がなければ依頼文の言語に従います。コマンド、スキル ID、JSON キー、列挙値、単位、引用原文は保持します。翻訳と原文を分け、言語から国・通貨・法域を推定しません。詳細仕様の該当資料を読み、既存の検証と権限確認を適用します。

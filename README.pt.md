@@ -1,5 +1,20 @@
 # Visualização de vendas e oportunidades de veículos
 
+<!-- product-guide:20261209:start -->
+
+## Quando escolher este fluxo
+
+### `vehicle-sales-opportunity`
+
+Para pesquisar acessórios: alinha métrica, região, período e fonte antes de comparar varejo, atacado ou registros.
+
+**Resultado e limites do caso.** Cenário UTV com fontes: grupos de recalls/catálogos sem duplicação → comparação delimitada e perguntas; sem demanda medida ou ajuste confirmado.
+
+[Entrada oficial do Skill](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [Caso em inglês](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Caso em chinês](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Use o idioma explicitamente solicitado; caso contrário, siga o idioma do pedido. Preserve comandos, identificadores, chaves JSON, valores enumerados, unidades e citações originais. Distinga traduções e originais. Não deduza país, moeda ou jurisdição pelo idioma. Leia as referências detalhadas relevantes e mantenha todas as verificações e autorizações existentes.

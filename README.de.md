@@ -1,5 +1,20 @@
 # Absatzvisualisierung und Chancenforschung für Fahrzeuge
 
+<!-- product-guide:20261209:start -->
+
+## Wann dieser Workflow passt
+
+### `vehicle-sales-opportunity`
+
+Für Fahrzeugzubehör-Recherche: Kennzahl, Region, Zeitraum und Quelle werden vor dem Vergleich abgeglichen statt Einzelhandel, Großhandel und Zulassungen zu mischen.
+
+**Fallergebnis und Grenzen.** Quellenbasiertes UTV-Szenario: bereinigte Rückruf-/Katalogkohorten → begrenzter Vergleich und Forschungsfragen; kein gemessener Zubehörbedarf oder Passformnachweis.
+
+[Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
+
+<!-- product-guide:20261209:end -->
+
+
 [简体中文](README.zh-CN.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Português](README.pt.md)
 
 Die ausdrücklich gewünschte Ausgabesprache verwenden, sonst der Sprache der Anfrage folgen. Befehle, Skill-IDs, JSON-Schlüssel, Enumerationswerte, Einheiten und Originalzitate unverändert lassen. Übersetzungen kennzeichnen. Land, Währung und Rechtsordnung nicht aus der Sprache ableiten. Relevante Detailreferenzen lesen und sämtliche bestehenden Prüfungen und Berechtigungsgrenzen einhalten.
