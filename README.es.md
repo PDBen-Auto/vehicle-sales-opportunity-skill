@@ -8,7 +8,7 @@
 
 Para investigar accesorios: alinea métrica, región, período y fuente antes de comparar ventas minoristas, mayoristas o registros.
 
-**Resultado y límites del caso.** Escenario UTV con fuentes: cohortes de retiros/catálogos deduplicadas → comparación limitada y preguntas; sin demanda medida ni ajuste confirmado.
+**Resultado y límites del caso.** El caso sintético inglés separa series minoristas y mayoristas del mismo período para hipótesis. El caso UTV chino con fuentes deduplica retiros/catálogos para comparar escenarios limitados. Ninguno prueba demanda real de accesorios ni ajuste.
 
 [Entrada oficial del Skill](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [Caso en inglés](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Caso en chino](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

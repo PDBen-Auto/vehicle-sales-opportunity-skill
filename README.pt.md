@@ -8,7 +8,7 @@
 
 Para pesquisar acessórios: alinha métrica, região, período e fonte antes de comparar varejo, atacado ou registros.
 
-**Resultado e limites do caso.** Cenário UTV com fontes: grupos de recalls/catálogos sem duplicação → comparação delimitada e perguntas; sem demanda medida ou ajuste confirmado.
+**Resultado e limites do caso.** O caso sintético inglês separa varejo e atacado do mesmo período para hipóteses. O caso UTV chinês com fontes elimina duplicações de recalls/catálogos para cenários delimitados. Nenhum comprova demanda real de acessórios ou ajuste.
 
 [Entrada oficial do Skill](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [Caso em inglês](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Caso em chinês](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

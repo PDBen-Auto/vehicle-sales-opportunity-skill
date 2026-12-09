@@ -8,7 +8,7 @@
 
 차량 액세서리 조사자를 위해 소매·도매·등록량을 섞기 전에 지표, 지역, 기간, 출처를 맞춰 비교합니다.
 
-**사례 결과와 제한.** 출처 기반 UTV 시나리오: 리콜·카탈로그 집단 중복 제거→범위가 있는 비교·조사 질문. 실제 액세서리 수요·장착 확인이 아닙니다.
+**사례 결과와 제한.** 영어 합성 사례는 동일 기간 소매·도매를 분리해 조사 가설을 만듭니다. 중국어 출처 기반 UTV 사례는 리콜·카탈로그 집단을 중복 제거해 제한된 시나리오를 비교합니다. 둘 다 실제 액세서리 수요·장착 확인이 아닙니다.
 
 [공식 Skill 경로](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [영어 사례](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [중국어 사례](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

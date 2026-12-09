@@ -8,7 +8,7 @@
 
 For vehicle accessory researchers: keep metric, geography, period and source consistent before comparing categories, beyond mixing retail, wholesale and registrations.
 
-**Worked result and limits.** Source-backed UTV scenario: deduplicated recall/catalog cohorts → bounded category comparison and research questions; not measured accessory demand or confirmed fitment.
+**Worked result and limits.** English synthetic case: matched-period retail and wholesale series produce separate research hypotheses. Chinese source-backed UTV case: deduplicated recall/catalog cohorts produce bounded scenario comparisons. Neither establishes measured accessory demand or confirmed fitment.
 
 [Formal Skill entry](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [English case](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Chinese case](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

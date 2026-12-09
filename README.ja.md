@@ -8,7 +8,7 @@
 
 車両用品の調査向け。小売・卸売・登録の混在を避け、指標、地域、期間、出典をそろえて比較します。
 
-**事例の結果と制約.** 出典付き UTV シナリオ：リコール・カタログ群の重複整理→範囲付き比較と調査課題。用品需要の実測や適合確認ではありません。
+**事例の結果と制約.** 英語の合成例では同期間の小売・卸売を分けて調査仮説を作ります。中国語の出典付き UTV 例ではリコール・カタログ群を重複整理して限定的なシナリオを比較します。どちらも用品需要の実測・適合確認ではありません。
 
 [正式な Skill 入口](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [英語の事例](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [中国語の事例](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

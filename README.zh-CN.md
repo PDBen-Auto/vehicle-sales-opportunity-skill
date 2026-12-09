@@ -8,7 +8,7 @@
 
 面向车辆配件研究者：比混用零售、批发及注册量多先统一指标、地区、期间和来源再比较品类。
 
-**案例结果及限制.** 有来源的 UTV 情景：召回/目录批次去重→有限边界品类比较及调研问题；不是实测配件需求或已确认适配。
+**案例结果及限制.** 英文合成案例：同期零售与批发序列分别形成调研假设。中文有来源 UTV 案例：召回/目录批次去重后形成有限边界情景比较。两者均不证明实测配件需求或真实适配。
 
 [正式 Skill 入口](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [英文案例](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [中文案例](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

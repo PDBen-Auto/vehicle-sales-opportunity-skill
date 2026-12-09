@@ -8,7 +8,7 @@
 
 Für Fahrzeugzubehör-Recherche: Kennzahl, Region, Zeitraum und Quelle werden vor dem Vergleich abgeglichen statt Einzelhandel, Großhandel und Zulassungen zu mischen.
 
-**Fallergebnis und Grenzen.** Quellenbasiertes UTV-Szenario: bereinigte Rückruf-/Katalogkohorten → begrenzter Vergleich und Forschungsfragen; kein gemessener Zubehörbedarf oder Passformnachweis.
+**Fallergebnis und Grenzen.** Der englische synthetische Fall trennt zeitlich vergleichbare Einzelhandels- und Großhandelsreihen für Forschungshypothesen. Der chinesische quellenbasierte UTV-Fall bereinigt Rückruf-/Katalogkohorten für begrenzte Szenarien. Keiner belegt Zubehörbedarf oder Passform.
 
 [Offizieller Skill-Einstieg](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [Fall auf Englisch](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Fall auf Chinesisch](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 

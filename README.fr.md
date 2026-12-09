@@ -8,7 +8,7 @@
 
 Pour la recherche d’accessoires : aligner indicateur, région, période et source avant de comparer, sans confondre ventes et immatriculations.
 
-**Résultat du cas et limites.** Scénario UTV sourcé : cohortes de rappels/catalogues dédupliquées → comparaison délimitée et questions ; ni demande mesurée ni compatibilité confirmée.
+**Résultat du cas et limites.** Le cas synthétique anglais sépare ventes au détail et en gros sur une période comparable pour formuler des hypothèses. Le cas UTV chinois sourcé déduplique rappels/catalogues pour des scénarios délimités. Aucun ne prouve demande réelle d’accessoires ou compatibilité.
 
 [Entrée officielle du Skill](https://github.com/PDBen-Auto/vehicle-sales-opportunity-skill/blob/main/skills/vehicle-sales-opportunity/SKILL.md) · [Cas en anglais](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html) · [Cas en chinois](https://pdben-auto.github.io/vehicle-sales-opportunity-skill/cases/utv-atv/)
 
