@@ -118,3 +118,16 @@ python -B cases/utv-atv/reproduce.py --verify-only
 ```
 
 检查范围与未验证事项见[验证说明](docs/VALIDATION.md)。CI 还会实际离线重建案例。通过内部检查不证明完整覆盖、市场事实或商业机会成立。
+
+
+## Product fit
+
+**Target users**  Vehicle-accessory researchers comparing populations and opportunity signals.
+
+**Why choose this workflow**  Choose this when metric, geography, period and source must stay consistent across cars, motorcycles, UTVs, ATVs and marine markets.
+
+**Inputs**  Vehicle, geography, period and source records. Outputs normalized comparisons, charts and opportunity research.
+
+**Case**  [Open the verified public case](https://pdben-auto.github.io/skillhub-cases/vehicle-sales-opportunity/en.html)
+
+**Boundaries**  Counts and scenarios are source-bound. They do not guarantee demand, sales or product-market fit.
